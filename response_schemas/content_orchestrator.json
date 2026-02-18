@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Orchestrator",
+  "agent_id": "6995b87f9838fedc8ed31c11",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "is_sub_agent": false,
+  "is_independent": false,
+  "has_image_output": false,
+  "has_voice": false,
+  "response_schema": {
+    "article_title": "string",
+    "article_content": "string",
+    "meta_description": "string",
+    "word_count": "number",
+    "seo_score": "number",
+    "keyword_density": "number",
+    "readability_score": "string",
+    "competition_level": "string",
+    "content_grade": "string",
+    "optimization_suggestions": ["string"],
+    "related_keywords": ["string"],
+    "headings": ["string"]
+  }
+}

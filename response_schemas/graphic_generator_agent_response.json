@@ -1,0 +1,26 @@
+{
+  "agent_name": "Graphic Generator Agent",
+  "agent_id": "6995b87fd207934008243ea7",
+  "description": "Creates hero images, social media graphics, and visual assets based on content context and user direction",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_description": "string",
+    "style_applied": "string",
+    "design_notes": "string"
+  },
+  "example_response": {
+    "image_description": "sample string",
+    "style_applied": "sample string",
+    "design_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

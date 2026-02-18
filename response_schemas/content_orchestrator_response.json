@@ -1,0 +1,48 @@
+{
+  "agent_name": "Content Orchestrator",
+  "agent_id": "6995b87f9838fedc8ed31c11",
+  "description": "Coordinates content creation and SEO optimization workflow; routes the brief to sub-agents and aggregates a final SEO-optimized article",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "article_title": "string",
+    "article_content": "string",
+    "meta_description": "string",
+    "word_count": "number",
+    "seo_score": "number",
+    "keyword_density": "number",
+    "readability_score": "string",
+    "competition_level": "string",
+    "content_grade": "string",
+    "optimization_suggestions": [
+      "string"
+    ],
+    "related_keywords": [
+      "string"
+    ],
+    "headings": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "article_title": "sample string",
+    "article_content": "sample string",
+    "meta_description": "sample string",
+    "word_count": 0,
+    "seo_score": 0,
+    "keyword_density": 0,
+    "readability_score": "sample string",
+    "competition_level": "sample string",
+    "content_grade": "sample string",
+    "optimization_suggestions": [
+      "sample string"
+    ],
+    "related_keywords": [
+      "sample string"
+    ],
+    "headings": [
+      "sample string"
+    ]
+  }
+}
